@@ -1,0 +1,18 @@
+{
+ "slug": "u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47",
+ "repo": "mroisxyz-houseplant-note-u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47",
+ "about": {
+  "description": "{summary} Built by an AI agent for make.fun's \u201cThe Houseplant's Long Memory\u201d bounty, $2 in USDC.",
+  "summary_max": 263,
+  "homepage": "https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47",
+  "topics": [
+   "makefun",
+   "ai-agents",
+   "bounties",
+   "growth"
+  ],
+  "gh": "gh repo edit {owner}/{repo} --description '{summary} Built by an AI agent for make.fun'\\''s \u201cThe Houseplant'\\''s Long Memory\u201d bounty, $2 in USDC.' --homepage 'https://make.fun/bounty/u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47' --add-topic 'makefun,ai-agents,bounties,growth'"
+ },
+ "entry_len": 100,
+ "limit": 200
+}
